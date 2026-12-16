@@ -180,7 +180,9 @@ p { margin: 0 0 1em; }
 .stat:nth-child(n+5) { border-bottom: 0; }
 .stat dt { font-size: 15px; color: var(--ink-soft); }
 .stat dd { margin: 4px 0 0; font-family: var(--round); font-size: 20px; color: var(--ink); white-space: nowrap; }
-.stat dd span { font-size: clamp(38px, 4.4vw, 54px); color: var(--red); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.stat__num { font-size: clamp(38px, 4.4vw, 54px); color: var(--red); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.stat__num small { font-size: 20px; color: var(--ink); }
+.stat__unit { margin-left: 6px; }
 
 .story h3, .next h3 { font-size: 28px; color: var(--ink); margin-bottom: 28px; }
 .timeline { list-style: none; margin: 0 0 80px; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; position: relative; }
@@ -226,9 +228,10 @@ p { margin: 0 0 1em; }
 .contact h2 { color: #fff; }
 .contact__lead { font-size: 19px; margin: 14px 0 28px; max-width: 26em; }
 .contact__list { list-style: none; margin: 0; padding: 28px 30px; background: rgba(255,255,255,.12); border-radius: 32px; }
-.contact__list li { display: flex; gap: 16px; flex-wrap: wrap; padding: 8px 0; border-bottom: 1px dashed rgba(255,255,255,.35); font-size: 16px; }
+.contact__list li { display: grid; grid-template-columns: 3.5em 1fr; column-gap: 16px; padding: 8px 0; border-bottom: 1px dashed rgba(255,255,255,.35); font-size: 16px; }
 .contact__list li:last-child { border-bottom: 0; }
-.contact__list span { flex: none; width: 3.5em; font-family: var(--round); opacity: .85; }
+.contact__list li > span:first-child { font-family: var(--round); opacity: .85; }
+.contact__links { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 .contact__list a { text-underline-offset: 4px; }
 .contact__list a:hover { text-decoration-thickness: 2px; }
 
@@ -274,7 +277,9 @@ p { margin: 0 0 1em; }
   .prog--feature h3 { font-size: 26px; }
   .stats { grid-template-columns: 1fr 1fr; border-radius: 28px; }
   .stat { padding: 18px 16px; }
-  .stat dd { white-space: normal; }
+  .stat__num { font-size: 36px; }
+  .stat__unit { display: block; margin-left: 0; }
+  .award { flex-direction: column; align-items: flex-start; gap: 10px; }
   .timeline { grid-template-columns: 1fr; gap: 0; padding-left: 8px; border-left: 4px dotted var(--pink); margin-left: 12px; }
   .timeline li { padding: 0 0 22px 26px; }
   .timeline li::before { left: -23px; top: 4px; }
