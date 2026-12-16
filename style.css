@@ -153,6 +153,14 @@ p { margin: 0 0 1em; }
   display: inline-block; font-family: var(--round); font-size: 16px; margin: 4px 0 0;
   background: rgba(255,255,255,.75); padding: 4px 14px; border-radius: 999px;
 }
+.prog__btn {
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 4px;
+  font-family: var(--round); font-size: 16px; text-decoration: none; color: #fff;
+  background: var(--red); padding: 8px 20px 8px 14px; border-radius: 999px; box-shadow: 0 4px 0 var(--red-deep);
+  transition: transform .2s cubic-bezier(.34,1.56,.64,1), background-color .2s;
+}
+.prog__btn:hover { background: var(--red-deep); transform: translateY(-2px) scale(1.04); }
+.prog__btn svg { width: 18px; height: 18px; fill: #fff; stroke: #fff; stroke-width: 1.5; stroke-linejoin: round; }
 .prog__icon { width: 52px; height: 52px; fill: none; stroke: var(--ink); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 .prog__icon .fill { fill: var(--red); stroke: var(--red); }
 .prog--butter { background: #FFF1C9; }
