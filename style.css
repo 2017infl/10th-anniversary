@@ -276,9 +276,10 @@ p { margin: 0 0 1em; }
   .prog, .prog--feature, .prog--wide { grid-column: span 1; padding: 26px; }
   .prog--feature h3 { font-size: 26px; }
   .stats { grid-template-columns: 1fr 1fr; border-radius: 28px; }
-  .stat { padding: 18px 16px; }
-  .stat__num { font-size: 36px; }
-  .stat__unit { display: block; margin-left: 0; }
+  .stat { padding: 18px 14px; }
+  .stat dd, .stat__num small { font-size: 17px; }
+  .stat__num { font-size: 30px; }
+  .stat__unit { margin-left: 4px; }
   .award { flex-direction: column; align-items: flex-start; gap: 10px; }
   .timeline { grid-template-columns: 1fr; gap: 0; padding-left: 8px; border-left: 4px dotted var(--pink); margin-left: 12px; }
   .timeline li { padding: 0 0 22px 26px; }
