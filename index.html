@@ -11,8 +11,8 @@
   <link rel="icon" href="./logo-icon.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=20261216b">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css?v=20261229">
 </head>
 <body>
   <a class="skip" href="#main">跳到主要內容</a>
@@ -31,49 +31,33 @@
   <main id="main">
     <!-- 1. 開頭 -->
     <section class="hero" id="top">
-      <div class="hero__text">
-        <p class="hero__years"><span>2017</span><span class="hero__years-line" aria-hidden="true"></span><span>2026</span></p>
+      <svg class="hero__head" viewBox="80 60 570 660" aria-hidden="true">
+        <g class="hero__head-red-g">
+          <path class="hero__head-red" d="M171 417 L250 213 C 282 137, 352 85, 437 85 C 547 85, 635 174, 635 283 V 689 H 402 V 596 C 340 632, 257 622, 257 575 V 417 Z"/>
+          <circle class="hero__head-eye" cx="364" cy="278" r="62"/>
+        </g>
+        <path class="hero__head-line" pathLength="1" d="M335 700 H 94 V 275 C 94 162, 186 74, 299 74 C 386 74, 460 126, 492 206 L 575 418 H 487 V 580 C 487 634, 410 640, 335 602 Z"/>
+      </svg>
+      <div class="wrap hero__inner">
+        <p class="hero__org">財團法人影響力教育基金會　2017–2026 十周年</p>
+        <p class="hero__brand" lang="en"><span>Be An</span><span>Influencer</span></p>
+        <p class="hero__slogan">學習，能讓未來更好</p>
         <h1>十年來，陪年輕人從高中一路走進職場</h1>
-        <p class="hero__lead">影響力教育基金會在探索、準備、定位、成長四個生涯階段，串連學校、企業與職場前輩，讓每一步都有人陪著走。</p>
         <div class="hero__actions">
           <a class="btn btn--red" href="#contact">合作邀約</a>
-          <a class="btn btn--ghost" href="#results">看十年成果</a>
+          <a class="btn btn--line" href="#results">看十年成果</a>
         </div>
-      </div>
-
-      <div class="road" aria-hidden="true">
-        <svg class="road__svg" viewBox="0 0 1200 340" preserveAspectRatio="none">
-          <path class="road__base" pathLength="1" d="M-20 250 C 60 250, 90 220, 150 220 S 360 130, 450 130 S 650 240, 750 240 S 960 120, 1050 120 S 1180 90, 1230 80"/>
-          <path class="road__dash" d="M-20 250 C 60 250, 90 220, 150 220 S 360 130, 450 130 S 650 240, 750 240 S 960 120, 1050 120 S 1180 90, 1230 80"/>
-        </svg>
-        <ol class="road__stops">
-          <li class="stop stop--butter" style="--y:65%">
-            <span class="stop__badge">
-              <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="15"/><path d="M29 19 L26.5 26.5 L19 29 L21.5 21.5 Z" class="fill"/></svg>
-            </span>
-            <span class="stop__label"><b>高中</b>探索興趣與方向</span>
-          </li>
-          <li class="stop stop--mint" style="--y:38%">
-            <span class="stop__badge">
-              <svg viewBox="0 0 48 48"><path d="M24 14 C 19 11, 13 11, 9 13 V 35 C 13 33, 19 33, 24 36 C 29 33, 35 33, 39 35 V 13 C 35 11, 29 11, 24 14 Z"/><path d="M24 14 V 36"/></svg>
-            </span>
-            <span class="stop__label"><b>大學</b>準備職涯基礎能力</span>
-          </li>
-          <li class="stop stop--sky" style="--y:70%">
-            <span class="stop__badge">
-              <svg viewBox="0 0 48 48"><path d="M24 40 C 24 40, 12 28, 12 20 A 12 12 0 0 1 36 20 C 36 28, 24 40, 24 40 Z"/><circle cx="24" cy="20" r="4.5" class="fill"/></svg>
-            </span>
-            <span class="stop__label"><b>初入職場</b>找到適合的路</span>
-          </li>
-          <li class="stop stop--pink" style="--y:35%">
-            <span class="stop__badge">
-              <svg viewBox="0 0 48 48"><path d="M24 40 V 22"/><path d="M24 26 C 24 18, 18 14, 11 14 C 11 21, 16 26, 24 26 Z" class="fill"/><path d="M24 22 C 24 15, 29 11, 37 11 C 37 18, 32 22, 24 22 Z"/></svg>
-            </span>
-            <span class="stop__label"><b>職場發展</b>持續精進成長</span>
-          </li>
-        </ol>
+        <dl class="hero__facts">
+          <div><dt>學涯領航員學員</dt><dd>980+ 人</dd></div>
+          <div><dt>影響力講堂參與</dt><dd>20 萬+ 人次</dd></div>
+          <div><dt>職涯輔導與課程</dt><dd>1,400+ 人次</dd></div>
+        </dl>
       </div>
     </section>
+    <div class="bands" aria-hidden="true">
+      <div class="band band--light"><div class="band__track"><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span></div></div>
+      <div class="band band--red"><div class="band__track"><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span></div></div>
+    </div>
 
     <!-- 2. 關於我們 -->
     <section class="about section" id="about">
@@ -117,6 +101,7 @@
             <p class="prog__for">對象：高中職生</p>
             <p>職業科系探索營。由職人帶領動手實作，讓高中職生親身體驗多元職業，找到興趣與目標，面對科系選擇不再徬徨。</p>
             <p class="prog__fact">新北 6 屆、高雄 3 屆｜30+ 堂體驗實作課程</p>
+            <div class="prog__links"><a class="prog__more" href="https://www.2017infl.org/academiccareerpolit" target="_blank" rel="noopener">了解完整介紹</a></div>
           </article>
           <article class="prog prog--feature prog--pink">
             <svg class="prog__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="6" width="14" height="22" rx="7"/><path d="M11 22 C 11 30, 17 34, 24 34 C 31 34, 37 30, 37 22"/><path d="M24 34 V 42"/><path d="M17 42 H 31"/></svg>
@@ -124,6 +109,7 @@
             <p class="prog__for">對象：社會新鮮人、想提升職能的職場人</p>
             <p>免費公益講座。邀請各界有影響力的人士分享經驗，聚焦職場熱門工具、管理與趨勢議題，幫助大家增進職場軟實力與跨域自學力。</p>
             <p class="prog__fact">每年 10–12 場｜已辦 75 場</p>
+            <div class="prog__links"><a class="prog__more" href="https://www.2017infl.org/lecture" target="_blank" rel="noopener">了解完整介紹</a></div>
           </article>
           <article class="prog prog--wide prog--mint">
             <svg class="prog__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="16" cy="18" r="6"/><circle cx="32" cy="18" r="6"/><path d="M6 38 C 6 31, 10 28, 16 28 C 20 28, 23 30, 24 33 C 25 30, 28 28, 32 28 C 38 28, 42 31, 42 38"/></svg>
@@ -138,6 +124,7 @@
             <p class="prog__for">對象：大學生到畢業五年內的新鮮人</p>
             <p>119 位職涯顧問與業師，透過自我探索、履歷健檢與線上一對一輔導，幫助年輕人釐清職涯目標；2026 年起以「履歷共投」陪學員實際投遞。</p>
             <p class="prog__fact">累積 1,400+ 人次</p>
+            <div class="prog__links"><a class="prog__more" href="https://www.2017infl.org/careerpilot" target="_blank" rel="noopener">了解完整介紹</a><a class="prog__more" href="https://www.2017infl.org/careerfortaiwan" target="_blank" rel="noopener">Career For Taiwan 一對一輔導</a></div>
           </article>
           <article class="prog prog--wide prog--mint">
             <svg class="prog__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 28 V 24 A 16 16 0 0 1 40 24 V 28"/><rect x="6" y="26" width="9" height="13" rx="4"/><rect x="33" y="26" width="9" height="13" rx="4"/></svg>
