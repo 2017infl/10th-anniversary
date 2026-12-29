@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=20261229c">
+  <link rel="stylesheet" href="./style.css?v=20261229d">
 </head>
 <body>
   <a class="skip" href="#main">跳到主要內容</a>
@@ -20,6 +20,7 @@
   <header class="topbar">
     <a class="topbar__logo" href="#top"><img src="./logo-gray.png" alt="影響力教育基金會 Be An Influencer Educational Foundation" width="2120" height="1000"></a>
     <nav class="topbar__nav" aria-label="頁面段落">
+      <a href="#finder">找到你的專案</a>
       <a href="#about">關於我們</a>
       <a href="#programs">專案項目</a>
       <a href="#results">十年成果</a>
@@ -59,6 +60,32 @@
       <div class="band band--red"><div class="band__track"><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span></div></div>
     </div>
 
+    <!-- 選身分找專案 -->
+    <section class="finder section" id="finder">
+      <div class="wrap">
+        <h2>你現在是哪一種身分？</h2>
+        <p class="section__lead">選一個最接近的，看看和你相關的專案。</p>
+        <div class="finder__tabs" role="group" aria-label="依身分篩選專案">
+          <button type="button" data-who="all" aria-pressed="true">全部</button>
+          <button type="button" data-who="highschool" aria-pressed="false">高中生</button>
+          <button type="button" data-who="graduate" aria-pressed="false">大學生與新鮮人</button>
+          <button type="button" data-who="worker" aria-pressed="false">職場工作者</button>
+          <button type="button" data-who="school" aria-pressed="false">學校與教師</button>
+          <button type="button" data-who="company" aria-pressed="false">企業與公部門</button>
+        </div>
+        <p class="finder__count" role="status"></p>
+        <ul class="finder__list">
+          <li data-for="highschool"><a href="#p-explore"><span class="finder__say">我是高中生，不知道該選什麼科系</span><span class="finder__prog"><b>學涯領航員</b>由職人帶領動手實作，親身體驗多元職業。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
+          <li data-for="graduate"><a href="#p-career"><span class="finder__say">我快畢業或剛開始工作，想找到方向</span><span class="finder__prog"><b>職涯領航員</b>自我探索、履歷健檢，還有線上一對一輔導。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
+          <li data-for="graduate worker"><a href="#p-lecture"><span class="finder__say">我想跟上職場趨勢，提升自己的能力</span><span class="finder__prog"><b>影響力講堂</b>免費公益講座，聽各界人士分享經驗。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
+          <li data-for="worker school"><a href="#p-podcast"><span class="finder__say">我想聽教育現場和企業怎麼談人才</span><span class="finder__prog"><b>影響力會客室</b>Podcast 節目，由高中職校長與企業家對談。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
+          <li data-for="school"><a href="#p-principal"><span class="finder__say">我是高中職校長，想和其他學校交流</span><span class="finder__prog"><b>高中校長研討會</b>邀請跨領域專家，與校長專題演講和對談。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
+          <li data-for="school company"><a href="#p-talk"><span class="finder__say">我們想邀請講者來談職場趨勢</span><span class="finder__prog"><b>執行長公益演講</b>分享最新職場趨勢與人力資源管理策略。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
+          <li data-for="school company"><a href="#contact"><span class="finder__say">我們想和基金會合作，或支持教育</span><span class="finder__prog"><b>合作與贊助</b>來信告訴我們你的想法，我們會盡快回覆。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+
     <!-- 2. 關於我們 -->
     <section class="about section" id="about">
       <div class="wrap about__grid">
@@ -95,7 +122,7 @@
         <h2>專案項目</h2>
         <p class="section__lead">透過不同專案，陪伴不同階段的人。</p>
         <div class="programs__grid">
-          <article class="prog prog--feature prog--butter">
+          <article class="prog prog--feature prog--butter" id="p-explore">
             <svg class="prog__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 38 L24 10 L42 38 Z"/><path d="M24 10 V 38"/><path d="M18 38 L24 28 L30 38"/></svg>
             <h3>學涯領航員</h3>
             <p class="prog__for">對象：高中職生</p>
@@ -103,7 +130,7 @@
             <p class="prog__fact">新北 6 屆、高雄 3 屆｜30+ 堂體驗實作課程</p>
             <div class="prog__links"><a class="prog__more" href="https://www.2017infl.org/academiccareerpolit" target="_blank" rel="noopener">了解完整介紹</a></div>
           </article>
-          <article class="prog prog--feature prog--pink">
+          <article class="prog prog--feature prog--pink" id="p-lecture">
             <svg class="prog__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="6" width="14" height="22" rx="7"/><path d="M11 22 C 11 30, 17 34, 24 34 C 31 34, 37 30, 37 22"/><path d="M24 34 V 42"/><path d="M17 42 H 31"/></svg>
             <h3>影響力講堂</h3>
             <p class="prog__for">對象：社會新鮮人、想提升職能的職場人</p>
@@ -111,14 +138,14 @@
             <p class="prog__fact">每年 10–12 場｜已辦 75 場</p>
             <div class="prog__links"><a class="prog__more" href="https://www.2017infl.org/lecture" target="_blank" rel="noopener">了解完整介紹</a></div>
           </article>
-          <article class="prog prog--wide prog--mint">
+          <article class="prog prog--wide prog--mint" id="p-principal">
             <svg class="prog__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="16" cy="18" r="6"/><circle cx="32" cy="18" r="6"/><path d="M6 38 C 6 31, 10 28, 16 28 C 20 28, 23 30, 24 33 C 25 30, 28 28, 32 28 C 38 28, 42 31, 42 38"/></svg>
             <h3>高中校長研討會</h3>
             <p class="prog__for">對象：高中職校長</p>
             <p>連結教育趨勢，邀請跨領域專家與校長進行專題演講與對談，建立彼此支持的網絡。</p>
             <p class="prog__fact">已辦 5 屆｜累積 170+ 人</p>
           </article>
-          <article class="prog prog--wide prog--sky">
+          <article class="prog prog--wide prog--sky" id="p-career">
             <svg class="prog__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M30 18 L 26 26 L 18 30 L 22 22 Z" class="fill"/></svg>
             <h3>職涯領航員</h3>
             <p class="prog__for">對象：大學生到畢業五年內的新鮮人</p>
@@ -126,7 +153,7 @@
             <p class="prog__fact">累積 1,400+ 人次</p>
             <div class="prog__links"><a class="prog__more" href="https://www.2017infl.org/careerpilot" target="_blank" rel="noopener">了解完整介紹</a><a class="prog__more" href="https://www.2017infl.org/careerfortaiwan" target="_blank" rel="noopener">Career For Taiwan 一對一輔導</a></div>
           </article>
-          <article class="prog prog--wide prog--mint">
+          <article class="prog prog--wide prog--mint" id="p-podcast">
             <svg class="prog__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 28 V 24 A 16 16 0 0 1 40 24 V 28"/><rect x="6" y="26" width="9" height="13" rx="4"/><rect x="33" y="26" width="9" height="13" rx="4"/></svg>
             <h3>影響力會客室</h3>
             <p class="prog__for">對象：職場人、教育工作者</p>
@@ -135,7 +162,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5 V 18.5 L 18.5 12 Z"/></svg>按此聆聽
             </a>
           </article>
-          <article class="prog prog--wide prog--pink">
+          <article class="prog prog--wide prog--pink" id="p-talk">
             <svg class="prog__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 30 V 18 L 30 10 V 38 L 10 30 Z"/><path d="M30 18 C 36 18, 38 21, 38 24 C 38 27, 36 30, 30 30"/><path d="M14 31 L 17 40 H 22 L 20 32"/></svg>
             <h3>執行長公益演講</h3>
             <p class="prog__for">對象：校園、企業、公部門</p>
@@ -240,6 +267,6 @@
     <p>財團法人影響力教育基金會　2017–2026 十周年</p>
   </footer>
 
-  <script src="./script.js?v=20261216"></script>
+  <script src="./script.js?v=20261229d"></script>
 </body>
 </html>

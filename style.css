@@ -91,7 +91,7 @@ p { margin: 0 0 1em; }
 /* 斜跑馬燈 */
 .bands { position: relative; z-index: 2; height: 150px; margin-top: -75px; overflow: hidden; pointer-events: none; }
 .bands::before { content: ""; position: absolute; inset: 0 0 50%; background: var(--ink); }
-.bands::after { content: ""; position: absolute; inset: 50% 0 0; background: var(--paper); }
+.bands::after { content: ""; position: absolute; inset: 50% 0 0; background: var(--milk); }
 .band {
   position: absolute; z-index: 1; left: -4%; width: 108%; top: 47px; height: 56px; overflow: hidden;
   display: flex; align-items: center; white-space: nowrap; font-weight: 900; font-size: 24px;
@@ -112,6 +112,30 @@ p { margin: 0 0 1em; }
 @keyframes meet { from { transform: translateX(320px); } to { transform: none; } }
 @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 @keyframes slide { to { transform: translateX(-50%); } }
+
+/* 選身分找專案 */
+.finder__tabs { display: flex; flex-wrap: wrap; gap: 10px; }
+.finder__tabs button {
+  font: inherit; font-size: 16px; font-weight: 700; line-height: 1.5; color: var(--ink); cursor: pointer;
+  padding: 10px 22px; border-radius: 999px; border: 1.5px solid #B9B4AA; background: transparent;
+  transition: background-color .2s, color .2s, border-color .2s;
+}
+.finder__tabs button:hover { border-color: var(--red); color: var(--red-deep); }
+.finder__tabs button[aria-pressed="true"] { background: var(--red); border-color: var(--red); color: #fff; }
+.finder__count { font-size: 15px; color: var(--ink-soft); margin: 22px 0 10px; min-height: 1.8em; }
+.finder__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid #CFCAC0; }
+.finder__list li { border-bottom: 1px solid #CFCAC0; }
+.finder__list a {
+  display: grid; grid-template-columns: 1fr 1fr 44px; gap: 24px; align-items: center;
+  padding: 22px 8px; text-decoration: none; transition: background-color .2s;
+}
+.finder__list a:hover { background: #fff; }
+.finder__say { font-size: 20px; font-weight: 700; line-height: 1.5; }
+.finder__prog { font-size: 16px; color: var(--ink-soft); line-height: 1.6; }
+.finder__prog b { display: block; font-size: 18px; color: var(--red-deep); }
+.finder__list svg { width: 44px; height: 44px; padding: 11px; border-radius: 50%; border: 1.5px solid #B9B4AA; fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: background-color .2s, stroke .2s, border-color .2s; }
+.finder__list a:hover svg { background: var(--red); border-color: var(--red); stroke: #fff; }
+.prog:target { box-shadow: 0 0 0 3px var(--red); }
 
 /* 關於我們 */
 .about { background: var(--paper); }
@@ -258,6 +282,11 @@ p { margin: 0 0 1em; }
   body { font-size: 16px; }
   .section { padding: 72px 0; }
   .topbar__logo img { height: 38px; }
+  .finder__tabs button { padding: 8px 16px; font-size: 15px; }
+  .finder__list a { grid-template-columns: 1fr 40px; gap: 6px 14px; padding: 18px 0; }
+  .finder__say { font-size: 18px; }
+  .finder__prog { grid-column: 1; }
+  .finder__list svg { grid-column: 2; grid-row: 1 / span 2; width: 40px; height: 40px; }
   .hero { padding: 264px 0 100px; }
   .hero__head { width: 190px; top: 24px; right: 24px; }
   .hero__org { font-size: 14px; margin-bottom: 12px; }
