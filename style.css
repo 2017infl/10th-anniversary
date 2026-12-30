@@ -116,6 +116,16 @@ p { margin: 0 0 1em; }
 @keyframes ten-blink { 0%, 6%, 100% { transform: none; } 3% { transform: scaleY(.06); } }
 @keyframes ten-fade { from { opacity: 0; } to { opacity: 1; } }
 
+/* 開頭背景照片：壓暗讓主視覺清楚；開場動畫播完才淡入 */
+.hero { position: relative; }
+.hero > .ten, .hero__name { position: relative; z-index: 1; }
+.hero__bg { position: absolute; inset: 0; }
+.hero__bg::after { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.66); }
+.hero__bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+@media (max-width: 960px) { .hero__bg img { object-position: 92% 50%; } }
+.ten__one path, .ten__flower { stroke: #fff; stroke-width: 7; paint-order: stroke; }
+@media (prefers-reduced-motion: no-preference) { .hero__bg { animation: ten-fade 1.4s 2.2s ease-out both; } }
+
 /* 選身分找專案 */
 .finder__tabs { display: flex; flex-wrap: wrap; gap: 10px; }
 .finder__tabs button {
