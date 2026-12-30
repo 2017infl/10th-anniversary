@@ -121,7 +121,7 @@ p { margin: 0 0 1em; }
 .hero > .ten, .hero__name { position: relative; z-index: 1; }
 .hero__bg { position: absolute; inset: 0; }
 .hero__bg::after { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.66); }
-.hero__bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+.hero__bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
 @media (max-width: 960px) { .hero__bg img { object-position: 92% 50%; } }
 .ten__one path, .ten__flower { stroke: #fff; stroke-width: 7; paint-order: stroke; }
 @media (prefers-reduced-motion: no-preference) { .hero__bg { animation: ten-fade 1.4s 2.2s ease-out both; } }
