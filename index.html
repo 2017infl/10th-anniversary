@@ -11,8 +11,8 @@
   <link rel="icon" href="./logo-icon.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=20261229d">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&family=Bowlby+One&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css?v=20261230a">
 </head>
 <body>
   <a class="skip" href="#main">跳到主要內容</a>
@@ -30,35 +30,39 @@
   </header>
 
   <main id="main">
-    <!-- 1. 開頭 -->
+    <!-- 1. 開頭：10 周年動畫主視覺 -->
     <section class="hero" id="top">
-      <svg class="hero__head" viewBox="80 60 570 660" aria-hidden="true">
-        <g class="hero__head-red-g">
-          <path class="hero__head-red" d="M171 417 L250 213 C 282 137, 352 85, 437 85 C 547 85, 635 174, 635 283 V 689 H 402 V 596 C 340 632, 257 622, 257 575 V 417 Z"/>
-          <circle class="hero__head-eye" cx="364" cy="278" r="62"/>
+      <svg class="ten" viewBox="20 40 1490 1090" role="img" aria-label="10th Anniversary 十周年">
+        <g class="ten__zero"><circle cx="950" cy="503" r="381"/></g>
+        <g class="ten__logo">
+          <path id="ten-arc" fill="none" d="M757 770 V 445 A 175 175 0 0 1 1075 344"/>
+          <text class="ten__be"><textPath href="#ten-arc" textLength="716" lengthAdjust="spacingAndGlyphs">Be An Influencer</textPath></text>
+          <g transform="translate(704 233) scale(.754)">
+            <path class="ten__red" d="M171 417 L250 213 C 282 137, 352 85, 437 85 C 547 85, 635 174, 635 283 V 689 H 402 V 596 C 340 632, 257 622, 257 575 V 417 Z"/>
+            <circle class="ten__white" cx="364" cy="278" r="62"/>
+            <path class="ten__line" d="M335 700 H 94 V 275 C 94 162, 186 74, 299 74 C 386 74, 460 126, 492 206 L 575 418 H 487 V 580 C 487 634, 410 640, 335 602 Z"/>
+          </g>
         </g>
-        <path class="hero__head-line" pathLength="1" d="M335 700 H 94 V 275 C 94 162, 186 74, 299 74 C 386 74, 460 126, 492 206 L 575 418 H 487 V 580 C 487 634, 410 640, 335 602 Z"/>
+        <g class="ten__one">
+          <path d="M116 490 L 228 225 C 256 160, 312 122, 380 122 C 464 122, 532 190, 532 275 V 884 H 236 V 490 Z"/>
+          <circle class="ten__white ten__blink" cx="359" cy="331" r="60"/>
+        </g>
+        <g class="ten__word"><text x="143" y="1111" textLength="119.2" lengthAdjust="spacingAndGlyphs" style="--i:0">A</text><text x="262.2" y="1111" textLength="125.6" lengthAdjust="spacingAndGlyphs" style="--i:1">N</text><text x="387.8" y="1111" textLength="125.6" lengthAdjust="spacingAndGlyphs" style="--i:2">N</text><text x="513.5" y="1111" textLength="61.3" lengthAdjust="spacingAndGlyphs" style="--i:3">I</text><text x="574.7" y="1111" textLength="113.1" lengthAdjust="spacingAndGlyphs" style="--i:4">V</text><text x="687.8" y="1111" textLength="95" lengthAdjust="spacingAndGlyphs" style="--i:5">E</text><text x="782.9" y="1111" textLength="113.6" lengthAdjust="spacingAndGlyphs" style="--i:6">R</text><text x="896.4" y="1111" textLength="108" lengthAdjust="spacingAndGlyphs" style="--i:7">S</text><text x="1004.4" y="1111" textLength="119.2" lengthAdjust="spacingAndGlyphs" style="--i:8">A</text><text x="1123.6" y="1111" textLength="113.6" lengthAdjust="spacingAndGlyphs" style="--i:9">R</text><text x="1237.2" y="1111" textLength="110.9" lengthAdjust="spacingAndGlyphs" style="--i:10">Y</text></g>
+        <g class="ten__pop ten__th" style="--d:1.75s"><text x="1275" y="245" textLength="94" lengthAdjust="spacingAndGlyphs">T</text><text x="1369" y="245" textLength="118" lengthAdjust="spacingAndGlyphs">H</text></g>
+        <g class="ten__pop ten__flower" style="--d:1.6s">
+          <path id="ten-petal" d="M712 157 L 669 112 C 648 86, 680 59, 712 59 C 744 59, 776 86, 755 112 Z"/>
+          <use href="#ten-petal" transform="rotate(90 712 159)"/><use href="#ten-petal" transform="rotate(180 712 159)"/><use href="#ten-petal" transform="rotate(270 712 159)"/>
+        </g>
+        <polyline class="ten__pop ten__zig" style="--d:1.85s" points="58,178 98,126 134,178 170,126 208,178 248,126"/>
+        <g class="ten__pop ten__dots" style="--d:2.05s"><circle cx="66" cy="712" r="15"/><circle cx="124" cy="695" r="15"/><circle cx="95" cy="761" r="15"/><circle cx="153" cy="752" r="15"/><circle cx="119" cy="810" r="15"/></g>
+        <path class="ten__pop ten__aster" style="--d:1.95s" d="M1424 517 V 637 M1364 577 H 1484 M1382 535 L 1466 619 M1466 535 L 1382 619"/>
+        <path class="ten__pop ten__star" style="--d:2s" d="M1290 744 L1297 789 L1334 762 L1307 799 L1352 806 L1307 813 L1334 850 L1297 823 L1290 868 L1283 823 L1246 850 L1273 813 L1228 806 L1273 799 L1246 762 L1283 789 Z"/>
       </svg>
-      <div class="wrap hero__inner">
-        <p class="hero__org">財團法人影響力教育基金會　2017–2026 十周年</p>
-        <p class="hero__brand" lang="en"><span>Be An</span><span>Influencer</span></p>
-        <p class="hero__slogan">學習，能讓未來更好</p>
-        <h1>十年來，陪年輕人從高中一路走進職場</h1>
-        <div class="hero__actions">
-          <a class="btn btn--red" href="#contact">合作邀約</a>
-          <a class="btn btn--line" href="#results">看十年成果</a>
-        </div>
-        <dl class="hero__facts">
-          <div><dt>學涯領航員學員</dt><dd>980+ 人</dd></div>
-          <div><dt>影響力講堂參與</dt><dd>20 萬+ 人次</dd></div>
-          <div><dt>職涯輔導與課程</dt><dd>1,400+ 人次</dd></div>
-        </dl>
+      <div class="hero__name">
+        <h1>財團法人影響力教育基金會</h1>
+        <p lang="en">Be An Influencer</p>
       </div>
     </section>
-    <div class="bands" aria-hidden="true">
-      <div class="band band--light"><div class="band__track"><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span><span>Be An Influencer</span></div></div>
-      <div class="band band--red"><div class="band__track"><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span><span>學習，能讓未來更好</span></div></div>
-    </div>
 
     <!-- 選身分找專案 -->
     <section class="finder section" id="finder">
@@ -267,6 +271,6 @@
     <p>財團法人影響力教育基金會　2017–2026 十周年</p>
   </footer>
 
-  <script src="./script.js?v=20261229d"></script>
+  <script src="./script.js?v=20261230a"></script>
 </body>
 </html>
