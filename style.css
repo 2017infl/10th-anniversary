@@ -73,7 +73,7 @@ p { margin: 0 0 1em; }
   gap: clamp(28px, 5vh, 52px); padding: 40px 24px 48px;
 }
 .ten { display: block; height: auto; width: min(100%, 820px, max(300px, calc((100vh - 310px) * 1.367))); overflow: visible; }
-.ten__one path { fill: var(--id-gray); }
+.ten__one path { fill: var(--id-red); }
 .ten__zero circle { fill: var(--id-pink); }
 .ten__red, .ten__be, .ten__flower { fill: var(--id-red); }
 .ten__white { fill: #fff; }
