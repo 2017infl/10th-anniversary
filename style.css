@@ -81,7 +81,7 @@ p { margin: 0 0 1em; }
 .ten__be { font-family: var(--brand); font-weight: 900; font-stretch: 125%; font-size: 67px; }
 .ten__word, .ten__th { font-family: "Bowlby One", "Archivo", "Arial Black", sans-serif; }
 .ten__word { fill: var(--id-pink); font-size: 149px; }
-.ten__th { fill: var(--id-gray); font-size: 146px; }
+.ten__th { fill: var(--id-pink); font-size: 146px; }
 .ten__zig { fill: none; stroke: var(--id-pink); stroke-width: 30; stroke-linecap: round; stroke-linejoin: round; }
 .ten__dots { fill: var(--id-gray); }
 .ten__aster { fill: none; stroke: var(--id-pink); stroke-width: 18; }
