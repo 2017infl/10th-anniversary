@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&family=Bowlby+One&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=20261230f">
+  <link rel="stylesheet" href="./style.css?v=20261230h">
 </head>
 <body>
   <a class="skip" href="#main">跳到主要內容</a>
@@ -70,8 +70,7 @@
     <!-- 選身分找專案 -->
     <section class="finder section" id="finder">
       <div class="wrap">
-        <h2>你現在是哪一種身分？</h2>
-        <p class="section__lead">選一個最接近的，看看和你相關的專案。</p>
+        <h2>你現在，站在哪裡？</h2>
         <div class="finder__tabs" role="group" aria-label="依身分篩選專案">
           <button type="button" data-who="all" aria-pressed="true">全部</button>
           <button type="button" data-who="highschool" aria-pressed="false">高中生</button>
@@ -82,11 +81,11 @@
         </div>
         <p class="finder__count" role="status"></p>
         <ul class="finder__list">
-          <li data-for="highschool"><a href="#p-explore"><span class="finder__say">我是高中生，不知道該選什麼科系</span><span class="finder__prog"><b>學涯領航員</b>由職人帶領動手實作，親身體驗多元職業。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
-          <li data-for="graduate"><a href="#p-career"><span class="finder__say">我快畢業或剛開始工作，想找到方向</span><span class="finder__prog"><b>職涯領航員</b>自我探索、履歷健檢，還有線上一對一輔導。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
-          <li data-for="graduate worker"><a href="#p-lecture"><span class="finder__say">我想跟上職場趨勢，提升自己的能力</span><span class="finder__prog"><b>影響力講堂</b>免費公益講座，聽各界人士分享經驗。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
-          <li data-for="worker school"><a href="#p-podcast"><span class="finder__say">我想聽教育現場和企業怎麼談人才</span><span class="finder__prog"><b>影響力會客室</b>Podcast 節目，由高中職校長與企業家對談。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
-          <li data-for="school"><a href="#p-principal"><span class="finder__say">我是高中職校長，想和其他學校交流</span><span class="finder__prog"><b>高中校長研討會</b>邀請跨領域專家，與校長專題演講和對談。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
+          <li data-for="highschool"><a href="#p-explore"><span class="finder__say">我是高中生，不知道未來要做什麼？</span><span class="finder__prog"><b>學涯領航員</b>由職人帶領動手實作，親身體驗多元職業。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
+          <li data-for="graduate"><a href="#p-career"><span class="finder__say">我在找工作，但履歷沒有回音</span><span class="finder__prog"><b>職涯領航員</b>自我探索、履歷健檢，還有線上一對一輔導。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
+          <li data-for="graduate worker"><a href="#p-lecture"><span class="finder__say">我想跟上職場趨勢，提升自己的能力</span><span class="finder__prog"><b>影響力講堂 x OM talk</b>免費公益講座，聽各界人士分享經驗。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
+          <li data-for="worker school"><a href="#p-podcast"><span class="finder__say">我想聽教育現場和企業怎麼談人才</span><span class="finder__prog"><b>影響力會客室</b>Podcast節目，教育、職涯的對談</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
+          <li data-for="school"><a href="#p-principal"><span class="finder__say">我是老師或校長，想把資源帶入校園</span><span class="finder__prog"><b>校園計畫與高中校長研討會</b>邀請各領域專家進行對談、交流。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
           <li data-for="school company"><a href="#p-talk"><span class="finder__say">我們想邀請講者來談職場趨勢</span><span class="finder__prog"><b>執行長公益演講</b>分享最新職場趨勢與人力資源管理策略。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
           <li data-for="school company"><a href="#contact"><span class="finder__say">我們想和基金會合作，或支持教育</span><span class="finder__prog"><b>合作與贊助</b>來信告訴我們你的想法，我們會盡快回覆。</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12 H 19 M13 6 L 19 12 L 13 18"/></svg></a></li>
         </ul>
@@ -140,9 +139,9 @@
           <article class="prog prog--feature prog--pink" id="p-lecture">
             <svg class="prog__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="6" width="14" height="22" rx="7"/><path d="M11 22 C 11 30, 17 34, 24 34 C 31 34, 37 30, 37 22"/><path d="M24 34 V 42"/><path d="M17 42 H 31"/></svg>
             <h3>影響力講堂</h3>
-            <p class="prog__for">對象：社會新鮮人、想提升職能的職場人</p>
+            <p class="prog__for">對象：職場人士</p>
             <p>免費公益講座。邀請各界有影響力的人士分享經驗，聚焦職場熱門工具、管理與趨勢議題，幫助大家增進職場軟實力與跨域自學力。</p>
-            <p class="prog__fact">每年 10–12 場｜已辦 75 場</p>
+            <p class="prog__fact">已辦78場</p>
             <div class="prog__links"><a class="prog__more" href="https://www.2017infl.org/lecture" target="_blank" rel="noopener">了解完整介紹</a></div>
           </article>
           <article class="prog prog--wide prog--mint" id="p-principal">
@@ -158,13 +157,13 @@
             <p class="prog__for">對象：大學生到畢業五年內的新鮮人</p>
             <p>119 位職涯顧問與業師，透過自我探索、履歷健檢與線上一對一輔導，幫助年輕人釐清職涯目標；2026 年起以「履歷共投」陪學員實際投遞。</p>
             <p class="prog__fact">累積 1,400+ 人次</p>
-            <div class="prog__links"><a class="prog__more" href="https://www.2017infl.org/careerpilot" target="_blank" rel="noopener">了解完整介紹</a><a class="prog__more" href="https://www.2017infl.org/careerfortaiwan" target="_blank" rel="noopener">Career For Taiwan 一對一輔導</a></div>
+            <div class="prog__links"><a class="prog__more" href="https://www.2017infl.org/careerpilot" target="_blank" rel="noopener">了解完整介紹</a></div>
           </article>
           <article class="prog prog--wide prog--mint" id="p-podcast">
             <svg class="prog__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 28 V 24 A 16 16 0 0 1 40 24 V 28"/><rect x="6" y="26" width="9" height="13" rx="4"/><rect x="33" y="26" width="9" height="13" rx="4"/></svg>
             <h3>影響力會客室</h3>
             <p class="prog__for">對象：職場人、教育工作者</p>
-            <p>Podcast 節目。邀請新北高中職校長與企業家，從教育現場的痛點談到產業的人才需求，讓對話成為合作的起點。</p>
+            <p>Podcast節目。邀請校長、教授、企業家等，從教育現場的痛點談到企業人才需求，從對話反思教育現況。</p>
             <a class="prog__btn" href="https://player.soundon.fm/p/a1253614-a07f-44c2-892a-906afe06796d" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5 V 18.5 L 18.5 12 Z"/></svg>按此聆聽
             </a>
@@ -188,7 +187,7 @@
         <dl class="stats">
           <div class="stat"><dt>學涯領航員學員</dt><dd><span class="stat__num"><span data-count="980">980</span><small>+</small></span><span class="stat__unit">人</span></dd></div>
           <div class="stat"><dt>北北基與高雄的學校</dt><dd><span class="stat__num"><span data-count="164">164</span></span><span class="stat__unit">所</span></dd></div>
-          <div class="stat"><dt>影響力講堂</dt><dd><span class="stat__num"><span data-count="75">75</span></span><span class="stat__unit">場</span></dd></div>
+          <div class="stat"><dt>影響力講堂</dt><dd><span class="stat__num"><span data-count="78">78</span></span><span class="stat__unit">場</span></dd></div>
           <div class="stat"><dt>講堂參與</dt><dd><span class="stat__num"><span data-count="20">20</span><small> 萬+</small></span><span class="stat__unit">人次</span></dd></div>
           <div class="stat"><dt>職涯輔導與課程</dt><dd><span class="stat__num"><span data-count="1400">1,400</span><small>+</small></span><span class="stat__unit">人次</span></dd></div>
           <div class="stat"><dt>職涯顧問與業師</dt><dd><span class="stat__num"><span data-count="119">119</span></span><span class="stat__unit">位</span></dd></div>
@@ -223,24 +222,61 @@
         </div>
 
         <h3 class="praise__sub">教育合作夥伴</h3>
-        <ul class="chips">
-          <li>新北市教育局</li><li>高雄市教育局</li><li>臺北榮民總醫院</li><li>台灣宏盟媒體集團</li><li>104 人力銀行</li><li>晨悅健檢</li><li>姊妹淘</li><li>震旦</li><li>守葳美學</li><li>救國團</li><li>華梵大學</li><li>人資小週末</li><li>人資萬應室</li><li>華僑協會總會</li><li>未來教育發展協會</li>
+        <h4 class="partners__label">公益贊助夥伴</h4>
+        <ul class="partners">
+          <li><img src="./logo-talentfirst.png" alt="一勢諮詢 Talent First" loading="lazy"></li>
+          <li><img src="./logo-omnicom.png" alt="OM 宏盟媒體 Omnicom Media" loading="lazy"></li>
+          <li><img src="./logo-mornjoy.png" alt="晨悅診所" loading="lazy"></li>
+          <li><img src="./logo-sowell.png" alt="守葳美學" loading="lazy"></li>
+          <li><img src="./logo-104.png" alt="104 人力銀行" loading="lazy"></li>
+          <li><img src="./logo-hrfriday.png" alt="人資小週末 HR Friday" loading="lazy"></li>
+          <li><img src="./logo-cyc.png" alt="救國團" loading="lazy"></li>
+          <li><img src="./logo-huafan.png" alt="華梵大學推廣教育處" loading="lazy"></li>
+        </ul>
+        <h4 class="partners__label">公家機關</h4>
+        <ul class="partners">
+          <li><img src="./logo-moe.png" alt="教育部" loading="lazy"></li>
+          <li><img src="./logo-ntpcedu.png" alt="新北市政府教育局" loading="lazy"></li>
+          <li><img src="./logo-khedu.png" alt="高雄市政府教育局" loading="lazy"></li>
+          <li><img src="./logo-mofa.png" alt="中華民國外交部" loading="lazy"></li>
+          <li><img src="./logo-ntpcsw.png" alt="新北市政府社會局" loading="lazy"></li>
+          <li><img src="./logo-ait.png" alt="美國在臺協會" loading="lazy"></li>
+          <li><img src="./logo-cdri.png" alt="商業發展研究院" loading="lazy"></li>
+        </ul>
+        <h4 class="partners__label">媒體</h4>
+        <ul class="partners">
+          <li><img src="./logo-babyou.png" alt="姊妹淘" loading="lazy"></li>
+          <li><img src="./logo-nownews.png" alt="今日新聞 NOWnews" loading="lazy"></li>
+          <li><img src="./logo-linetoday.svg" alt="LINE TODAY" loading="lazy"></li>
+          <li><img src="./logo-yahoo.svg" alt="Yahoo!新聞" loading="lazy"></li>
+          <li><img src="./logo-ftv.png" alt="民視" loading="lazy"></li>
+          <li><img src="./logo-chinatimes.png" alt="中時新聞網" loading="lazy"></li>
+          <li><img src="./logo-owlnews.svg" alt="OwlNews 奧丁丁新聞" loading="lazy"></li>
+          <li><img src="./logo-sina.png" alt="新浪" loading="lazy"></li>
+          <li><img src="./logo-hinet.png" alt="HiNet 生活誌" loading="lazy"></li>
+          <li><img src="./logo-yam.png" alt="蕃薯藤 yamNews" loading="lazy"></li>
+          <li><img src="./logo-aurora.png" alt="震旦" loading="lazy"></li>
+          <li><img src="./logo-taiwannet.png" alt="台灣產經新聞" loading="lazy"></li>
+          <li><img src="./logo-innews.svg" alt="引新聞" loading="lazy"></li>
         </ul>
 
         <h3 class="praise__sub">曾來分享的講者（部分）</h3>
         <ul class="speakers">
-          <li><b>嚴長壽</b>公益平台文化基金會</li>
-          <li><b>洪蘭</b>實驗心理學博士</li>
-          <li><b>丁菱娟</b>奧美廣告創辦人</li>
-          <li><b>吳建宏</b>台灣 IBM 總經理</li>
-          <li><b>陳慧蓉</b>台灣微軟首席營運長</li>
-          <li><b>郝廣才</b>作家、主持人</li>
-          <li><b>褚士瑩</b>作家</li>
-          <li><b>彭冠宇</b>台積電慈善基金會</li>
-          <li><b>李天任</b>華梵大學校長</li>
-          <li><b>林火旺</b>臺灣大學哲學系退休教授</li>
-          <li><b>劉宥彤</b>永齡慈善基金會執行長</li>
-          <li><b>宛志蘋</b>金鐘廣播主持人</li>
+          <li><img src="./speaker-yanchangshou.jpg" alt="嚴長壽" width="320" height="320" loading="lazy"><b>嚴長壽</b>公益平台文化基金會</li>
+          <li><img src="./speaker-honglan.jpg" alt="洪蘭" width="320" height="320" loading="lazy"><b>洪蘭</b>實驗心理學博士</li>
+          <li><img src="./speaker-dinglingjuan.jpg" alt="丁菱娟" width="320" height="320" loading="lazy"><b>丁菱娟</b>奧美廣告創辦人</li>
+          <li><img src="./speaker-wujianhong.jpg" alt="吳建宏" width="320" height="320" loading="lazy"><b>吳建宏</b>台灣 IBM 總經理</li>
+          <li><img src="./speaker-chenhuirong.jpg" alt="陳慧蓉" width="320" height="320" loading="lazy"><b>陳慧蓉</b>台灣微軟首席營運長</li>
+          <li><img src="./speaker-haoguangcai.jpg" alt="郝廣才" width="320" height="320" loading="lazy"><b>郝廣才</b>作家、主持人</li>
+          <li><img src="./speaker-chushiying.jpg" alt="褚士瑩" width="320" height="320" loading="lazy"><b>褚士瑩</b>作家</li>
+          <li><img src="./speaker-pengguanyu.jpg" alt="彭冠宇" width="320" height="320" loading="lazy"><b>彭冠宇</b>台積電慈善基金會</li>
+          <li><img src="./speaker-litianren.jpg" alt="李天任" width="320" height="320" loading="lazy"><b>李天任</b>華梵大學校長</li>
+          <li><img src="./speaker-linhuowang.jpg" alt="林火旺" width="320" height="320" loading="lazy"><b>林火旺</b>臺灣大學哲學系退休教授</li>
+          <li><img src="./speaker-liuyoutong.jpg" alt="劉宥彤" width="320" height="320" loading="lazy"><b>劉宥彤</b>永齡慈善基金會執行長</li>
+          <li><img src="./speaker-wanzhiping.jpg" alt="宛志蘋" width="320" height="320" loading="lazy"><b>宛志蘋</b>金鐘廣播主持人</li>
+          <li><img src="./speaker-huangliping.jpg" alt="黃麗萍" width="320" height="320" loading="lazy"><b>黃麗萍</b>宏盟媒體執行長</li>
+          <li><img src="./speaker-huangqunren.jpg" alt="黃群仁" width="320" height="320" loading="lazy"><b>黃群仁</b>今日傳媒董事長</li>
+          <li><img src="./speaker-wangrongchun.jpg" alt="王榮春" width="320" height="320" loading="lazy"><b>王榮春</b>104 職涯永續長</li>
         </ul>
       </div>
     </section>
@@ -274,6 +310,6 @@
     <p>財團法人影響力教育基金會　2017–2026 十周年</p>
   </footer>
 
-  <script src="./script.js?v=20261230f"></script>
+  <script src="./script.js?v=20261230h"></script>
 </body>
 </html>
