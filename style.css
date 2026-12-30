@@ -247,6 +247,9 @@ p { margin: 0 0 1em; }
 .partners { list-style: none; margin: 0 0 36px; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
 .partners li { background: #fff; border: 1px solid var(--line); border-radius: 12px; height: 104px; padding: 16px 20px; display: flex; align-items: center; justify-content: center; }
 .partners img { width: 100%; height: 100%; object-fit: contain; }
+.schools { list-style: none; margin: 0 0 36px; padding: 24px 16px; display: grid; grid-template-columns: repeat(9, 1fr); gap: 24px 8px; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+.schools li { font-size: 14px; line-height: 1.4; text-align: center; }
+.schools img { width: 72px; height: 60px; object-fit: contain; margin: 0 auto 8px; }
 .partners + .praise__sub { margin-top: 64px; }
 .speakers { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 32px 20px; }
 .speakers li { font-size: 15px; color: var(--ink-soft); line-height: 1.5; }
@@ -287,6 +290,7 @@ p { margin: 0 0 1em; }
   .next__list { grid-template-columns: 1fr; }
   .speakers { grid-template-columns: repeat(3, 1fr); }
   .partners { grid-template-columns: repeat(4, 1fr); }
+  .schools { grid-template-columns: repeat(6, 1fr); }
   .topbar__nav a:not(.topbar__cta) { display: none; }
 }
 
@@ -319,5 +323,8 @@ p { margin: 0 0 1em; }
   .speakers b { font-size: 17px; }
   .partners { grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .partners li { height: 76px; padding: 10px; }
+  .schools { grid-template-columns: repeat(4, 1fr); gap: 18px 4px; padding: 18px 8px; }
+  .schools li { font-size: 12px; }
+  .schools img { width: 56px; height: 48px; margin-bottom: 6px; }
   .contact__list { padding: 20px; }
 }
