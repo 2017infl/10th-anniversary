@@ -90,7 +90,7 @@ p { margin: 0 0 1em; }
 .hero__name p { font-family: var(--brand); font-weight: 900; font-stretch: 125%; font-size: clamp(18px, 2vw, 26px); line-height: 1.4; margin: 4px 0 0; color: var(--id-pink); }
 
 @media (prefers-reduced-motion: no-preference) {
-  .ten g, .ten path, .ten polyline, .ten circle, .ten text { transform-box: fill-box; transform-origin: center; }
+  .ten__zero, .ten__one, .ten__logo, .ten__pop, .ten__word text, .ten__blink { transform-box: fill-box; transform-origin: center; }
   /* 圓點放大成 0 → 1 跳進來落地 → 標誌、文字、裝飾依序出現 → 眨眼 */
   .ten__zero { animation: ten-zero 1s both; }
   .ten__one { transform-origin: 50% 100%; animation: ten-one .95s .65s both; }
